@@ -51,6 +51,16 @@ python Main.py
 - Data cleaning
 - Data visualization
 - Business insights
+  ## Project Visualizations
+
+### Sales by Category
+![Sales Chart](sales_chart.png)
+
+### Profit by Category
+![Profit Chart](profit_chart.png)
+
+### Monthly Sales Trend
+![Monthly Sales](monthly_sales.png)
 
 ## Author
 Sravani Nakka
